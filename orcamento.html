@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pedir Orçamento — Bricodi</title>
+  <meta name="description" content="Peça o seu orçamento gratuito à Bricodi. Descreva a obra, envie fotografias do espaço e receba uma proposta sem compromisso." />
+  <meta name="keywords" content="pedir orçamento remodelação, orçamento mudança, orçamento obra" />
+  <meta name="author" content="Bricodi" />
+  <link rel="canonical" href="https://www.bricodi.pt/orcamento.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Bricodi" />
+  <meta property="og:title" content="Pedir Orçamento — Bricodi" />
+  <meta property="og:description" content="Descreva a obra, envie fotografias do espaço e receba uma proposta sem compromisso." />
+  <meta property="og:url" content="https://www.bricodi.pt/orcamento.html" />
+  <meta property="og:image" content="https://www.bricodi.pt/imagens/og-bricodi.jpg" />
+  <meta property="og:locale" content="pt_PT" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pedir Orçamento — Bricodi" />
+  <meta name="twitter:description" content="Descreva a obra, envie fotografias do espaço e receba uma proposta sem compromisso." />
+  <meta name="twitter:image" content="https://www.bricodi.pt/imagens/og-bricodi.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/orcamento.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Brico<span>di</span><small>&nbsp;Remodelações</small></a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="sobre.html">Sobre Nós</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <a href="orcamento.html" class="btn btn-accent" aria-current="page">Pedir Orçamento</a>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="quote-header">
+      <div class="container quote-layout">
+        <aside class="quote-aside">
+          <p class="eyebrow">Sem compromisso</p>
+          <h1>Peça o seu orçamento</h1>
+          <p>Preencha os campos abaixo com o máximo de detalhe possível — quanto mais informação e fotografias enviar, mais rigorosa será a proposta.</p>
+
+          <ul class="quote-steps">
+            <li><span>01</span> Preenche o formulário com os dados do pedido.</li>
+            <li><span>02</span> A nossa equipa analisa o pedido e, se necessário, agenda uma visita.</li>
+            <li><span>03</span> Recebe uma proposta detalhada por email, até 24h úteis.</li>
+          </ul>
+        </aside>
+
+        <form class="quote-form" data-validated-form novalidate data-reveal>
+          <fieldset class="quote-fieldset">
+            <legend>Os seus dados</legend>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="q-nome">Nome <span class="req">*</span></label>
+                <input type="text" id="q-nome" name="nome" data-validate="required" autocomplete="name" />
+                <span class="form-error"></span>
+              </div>
+              <div class="form-field">
+                <label for="q-email">Email <span class="req">*</span></label>
+                <input type="email" id="q-email" name="email" data-validate="required email" autocomplete="email" />
+                <span class="form-error"></span>
+              </div>
+              <div class="form-field">
+                <label for="q-telefone">Telefone <span class="req">*</span></label>
+                <input type="tel" id="q-telefone" name="telefone" data-validate="required phone" autocomplete="tel" />
+                <span class="form-error"></span>
+              </div>
+              <div class="form-field">
+                <label for="q-localidade">Localidade <span class="req">*</span></label>
+                <input type="text" id="q-localidade" name="localidade" data-validate="required" autocomplete="address-level2" />
+                <span class="form-error"></span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="quote-fieldset">
+            <legend>Tipo de serviço</legend>
+            <div class="service-type-grid" role="group" aria-label="Tipo de serviço pretendido">
+              <div class="service-type-option">
+                <input type="radio" id="tipo-mudancas" name="tipo_servico" value="Mudanças" data-validate="required" data-error-target="tipo-servico-error" />
+                <label for="tipo-mudancas">Mudanças</label>
+              </div>
+              <div class="service-type-option">
+                <input type="radio" id="tipo-remodelacoes" name="tipo_servico" value="Remodelações" data-validate="required" data-error-target="tipo-servico-error" />
+                <label for="tipo-remodelacoes">Remodelações</label>
+              </div>
+              <div class="service-type-option">
+                <input type="radio" id="tipo-portas-janelas" name="tipo_servico" value="Portas e Janelas" data-validate="required" data-error-target="tipo-servico-error" />
+                <label for="tipo-portas-janelas">Portas e Janelas</label>
+              </div>
+              <div class="service-type-option">
+                <input type="radio" id="tipo-pavimentos" name="tipo_servico" value="Pavimentos" data-validate="required" data-error-target="tipo-servico-error" />
+                <label for="tipo-pavimentos">Pavimentos</label>
+              </div>
+              <div class="service-type-option">
+                <input type="radio" id="tipo-cozinhas" name="tipo_servico" value="Cozinhas" data-validate="required" data-error-target="tipo-servico-error" />
+                <label for="tipo-cozinhas">Cozinhas</label>
+              </div>
+            </div>
+            <span class="form-error error-block" id="tipo-servico-error"></span>
+          </fieldset>
+
+          <fieldset class="quote-fieldset">
+            <legend>Descrição do pedido</legend>
+            <div class="form-field full">
+              <label for="q-descricao">Descreva o que precisa <span class="req">*</span></label>
+              <textarea id="q-descricao" name="descricao" data-validate="required" placeholder="Ex.: substituição de 4 janelas na sala e quarto, medidas aproximadas 1,20 x 1,40 m..."></textarea>
+              <span class="form-error"></span>
+            </div>
+          </fieldset>
+
+          <fieldset class="quote-fieldset">
+            <legend>Fotografias do espaço</legend>
+            <div class="upload-zone">
+              <div class="upload-icon" aria-hidden="true">＋</div>
+              <p><strong>Clique para carregar</strong> ou arraste as fotografias para aqui</p>
+              <span class="upload-hint">JPG ou PNG, até 10 MB por ficheiro</span>
+              <input type="file" id="q-fotos" name="fotos" accept="image/*" multiple />
+            </div>
+            <ul class="upload-preview-list" aria-live="polite"></ul>
+          </fieldset>
+
+          <div class="consent-row">
+            <input type="checkbox" id="q-consentimento" name="consentimento" data-validate="required" data-error-target="consentimento-error" />
+            <label for="q-consentimento">Autorizo o tratamento dos meus dados de acordo com a <a href="privacidade.html">Política de Privacidade</a>, para efeitos de resposta a este pedido. <span class="req">*</span></label>
+          </div>
+          <span class="form-error" id="consentimento-error"></span>
+
+          <div class="form-submit-row mt-3">
+            <button type="submit" class="btn btn-accent">Enviar Pedido de Orçamento</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Brico<span>di</span></a>
+          <p>Mudanças, remodelações e obras, do primeiro contacto ao acabamento final.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navegação</h3>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="sobre.html">Sobre Nós</a></li>
+            <li><a href="orcamento.html">Pedir Orçamento</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <ul>
+            <li><a href="tel:+351210000000">21 000 00 00</a></li>
+            <li><a href="mailto:geral@bricodi.pt">geral@bricodi.pt</a></li>
+            <li><address>Rua Exemplo, 123<br />4000-000 Porto</address></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Horário</h3>
+          <ul>
+            <li>Seg. – Sex.: 09h00 – 18h30</li>
+            <li>Sábado: 09h00 – 13h00</li>
+            <li>Domingo: Encerrado</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year></span> Bricodi. Todos os direitos reservados.</p>
+        <ul>
+          <li><a href="privacidade.html">Política de Privacidade</a></li>
+          <li><a href="termos.html">Termos e Condições</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>

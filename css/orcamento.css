@@ -1,0 +1,183 @@
+/* ============================================================
+   BRICODI — orcamento.css
+   Estilos exclusivos da página Pedir Orçamento.
+   ============================================================ */
+
+.quote-header {
+  padding-top: calc(84px + var(--space-5));
+  padding-bottom: var(--space-4);
+}
+
+.quote-layout {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.quote-aside {
+  position: sticky;
+  top: calc(84px + var(--space-3));
+}
+
+.quote-aside .eyebrow { margin-bottom: var(--space-2); }
+.quote-aside h1 { font-size: clamp(1.8rem, 3vw, var(--fs-xl)); max-width: 12ch; }
+.quote-aside p { color: var(--c-grey-700); margin-top: var(--space-2); max-width: 40ch; }
+
+.quote-steps { margin-top: var(--space-4); }
+
+.quote-steps li {
+  display: flex;
+  gap: 1em;
+  padding-block: var(--space-2);
+  border-top: var(--border-hair);
+  font-size: var(--fs-sm);
+  color: var(--c-grey-700);
+}
+
+.quote-steps li span {
+  font-family: var(--font-mono);
+  color: var(--c-orange);
+  flex-shrink: 0;
+}
+
+.quote-form {
+  background: var(--c-white);
+  border: var(--border-hair);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-soft);
+  border-top: 3px solid var(--c-orange);
+}
+
+.quote-fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 var(--space-4);
+}
+
+.quote-fieldset legend {
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-orange-dark);
+  padding: 0;
+  margin-bottom: var(--space-3);
+}
+
+.service-type-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.7em;
+}
+
+.service-type-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.service-type-option label {
+  display: block;
+  border: 1px solid var(--c-grey-200);
+  border-radius: var(--radius-sm);
+  padding: 0.9em 1em;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color var(--dur-fast) ease, background var(--dur-fast) ease, color var(--dur-fast) ease;
+}
+
+.service-type-option input:checked + label {
+  border-color: var(--c-orange);
+  background: var(--c-orange);
+  color: var(--c-white);
+}
+
+.service-type-option input:focus-visible + label {
+  outline: 2px solid var(--c-orange);
+  outline-offset: 2px;
+}
+
+/* ---------- Upload de fotografias ---------- */
+.upload-zone {
+  border: 1.5px dashed var(--c-grey-200);
+  border-radius: var(--radius-sm);
+  padding: var(--space-4);
+  text-align: center;
+  cursor: pointer;
+  transition: border-color var(--dur-fast) ease, background var(--dur-fast) ease;
+  position: relative;
+}
+
+.upload-zone:hover,
+.upload-zone.is-dragover {
+  border-color: var(--c-orange);
+  background: var(--c-grey-50);
+}
+
+.upload-zone input[type="file"] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+}
+
+.upload-zone .upload-icon {
+  width: 40px; height: 40px;
+  margin-inline: auto var(--space-2);
+  border: var(--border-hair);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--c-orange);
+  font-size: 1.2rem;
+}
+
+.upload-zone p { font-size: var(--fs-sm); color: var(--c-grey-700); }
+.upload-zone p strong { color: var(--c-black); }
+.upload-zone .upload-hint { font-size: var(--fs-2xs); color: var(--c-grey-600); margin-top: 0.4em; }
+
+.upload-preview-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6em;
+  margin-top: var(--space-2);
+}
+
+.upload-preview-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  background: var(--c-grey-50);
+  border: var(--border-hair);
+  border-radius: var(--radius-sm);
+  padding: 0.5em 0.9em;
+  font-size: var(--fs-2xs);
+  font-family: var(--font-mono);
+}
+
+.upload-preview-item button {
+  background: none;
+  border: none;
+  color: var(--c-grey-600);
+  font-size: 1rem;
+  line-height: 1;
+}
+.upload-preview-item button:hover { color: #b3261e; }
+
+.consent-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7em;
+  margin-top: var(--space-3);
+}
+
+.consent-row input { margin-top: 0.35em; }
+.consent-row label { font-size: var(--fs-xs); color: var(--c-grey-700); }
+.consent-row a { color: var(--c-black); text-decoration: underline; text-underline-offset: 2px; }

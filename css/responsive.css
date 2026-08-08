@@ -1,0 +1,114 @@
+/* ============================================================
+   BRICODI — responsive.css
+   Ajustes por breakpoint para todas as páginas.
+   Mobile-first nas regras base; aqui tratamos os desvios
+   necessários em ecrãs grandes, tablets e telemóveis.
+   ============================================================ */
+
+/* ---------- Ecrãs grandes (> 1600px) ---------- */
+@media (min-width: 1600px) {
+  :root { --container-max: 1440px; }
+  .hero-content { max-width: 720px; }
+}
+
+/* ---------- Tablet (≤ 1024px) ---------- */
+@media (max-width: 1024px) {
+  .hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero-media { min-height: 46vh; order: -1; }
+  .hero-content { max-width: 100%; padding-block: var(--space-5); }
+
+  .services-intro { grid-template-columns: 1fr; gap: var(--space-2); }
+  .services-grid { grid-template-columns: repeat(4, 1fr); }
+  .service-card,
+  .service-card:nth-child(3n+1),
+  .service-card:nth-child(3n+2) { grid-column: span 2; }
+  .service-card:nth-child(3n+3) { grid-column: span 2; min-height: 240px; }
+
+  .process .section-head { grid-template-columns: 1fr; gap: var(--space-2); }
+  .process-list { grid-template-columns: repeat(2, 1fr); }
+
+  .areas-layout { grid-template-columns: 1fr; gap: var(--space-3); }
+
+  .page-header-grid { grid-template-columns: 1fr; gap: var(--space-2); }
+
+  .service-detail { grid-template-columns: 1fr; gap: var(--space-3); }
+  .service-detail:nth-of-type(even) .service-detail-media { order: 0; }
+  .service-detail-media { aspect-ratio: 16 / 9; }
+
+  .contact-layout { grid-template-columns: 1fr; gap: var(--space-4); }
+  .quote-layout { grid-template-columns: 1fr; }
+  .quote-aside { position: static; }
+
+  .footer-grid { grid-template-columns: 1fr 1fr; row-gap: var(--space-4); }
+}
+
+/* ---------- Mobile (≤ 720px) ---------- */
+@media (max-width: 720px) {
+  :root { --space-6: 4rem; --space-7: 5rem; }
+
+  .header-inner { height: 68px; }
+  .site-header { position: fixed; }
+  .hero { padding-top: 68px; }
+
+  .main-nav {
+    position: fixed;
+    inset: 68px 0 0 0;
+    background: var(--c-white);
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    padding: var(--space-4) var(--container-pad);
+    transform: translateX(100%);
+    transition: transform var(--dur-med) var(--ease-out);
+    gap: 0;
+    overflow-y: auto;
+  }
+  .main-nav.is-open { transform: translateX(0); }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    width: 100%;
+  }
+  .nav-list li { width: 100%; border-bottom: var(--border-hair); }
+  .nav-list a { display: block; padding-block: var(--space-2); font-size: var(--fs-md); }
+
+  .main-nav .btn { margin-top: var(--space-3); width: 100%; }
+
+  .menu-toggle { display: flex; }
+
+  .hero-actions { flex-direction: column; align-items: stretch; }
+  .hero-meta { flex-direction: column; gap: var(--space-2); }
+
+  .services-grid { grid-template-columns: 1fr; }
+  .service-card,
+  .service-card:nth-child(3n+1),
+  .service-card:nth-child(3n+2),
+  .service-card:nth-child(3n+3) { grid-column: span 1; min-height: auto; }
+
+  .process-list { grid-template-columns: 1fr; }
+
+  .service-includes { grid-template-columns: 1fr; }
+
+  .services-cta-strip { flex-direction: column; align-items: flex-start; text-align: left; }
+  .services-cta-strip .btn { width: 100%; justify-content: center; }
+
+  .form-grid { grid-template-columns: 1fr; }
+  .contact-form-wrap { padding: var(--space-3); }
+
+  .service-type-grid { grid-template-columns: 1fr 1fr; }
+
+  .footer-grid { grid-template-columns: 1fr; gap: var(--space-3); }
+  .footer-bottom { flex-direction: column; align-items: flex-start; }
+
+  .quick-contact span.label { display: none; }
+
+  .cta-final .hero-actions { flex-direction: column; }
+}
+
+/* ---------- Telemóveis pequenos (≤ 400px) ---------- */
+@media (max-width: 400px) {
+  :root { --container-pad: 1.1rem; }
+  .service-type-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,92 @@
+/* ============================================================
+   BRICODI — servicos.css
+   Estilos exclusivos da página de Serviços.
+   ============================================================ */
+
+.page-header {
+  padding-top: calc(84px + var(--space-5));
+  padding-bottom: var(--space-4);
+  background: var(--c-grey-50);
+}
+
+.page-header .eyebrow { margin-bottom: var(--space-2); }
+.page-header h1 { max-width: 16ch; }
+.page-header .lede { margin-top: var(--space-2); }
+
+.page-header-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: var(--space-4);
+  align-items: end;
+}
+
+/* ---------- Lista de serviços detalhada ---------- */
+.service-detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+  align-items: center;
+  padding-block: var(--space-6);
+  border-bottom: var(--border-hair);
+}
+
+.service-detail:last-of-type { border-bottom: none; }
+
+.service-detail:nth-of-type(even) .service-detail-media { order: 2; }
+
+.service-detail-media {
+  aspect-ratio: 5 / 4;
+}
+
+.service-detail-body .num-tag {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--c-orange);
+  letter-spacing: 0.1em;
+}
+
+.service-detail-body h2 {
+  font-size: clamp(1.6rem, 2.6vw, var(--fs-xl));
+  margin-block: var(--space-2) var(--space-2);
+}
+
+.service-detail-body p { color: var(--c-grey-700); max-width: 52ch; }
+
+.service-includes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6em 1.4em;
+  margin-top: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.service-includes li {
+  font-size: var(--fs-sm);
+  color: var(--c-ink);
+  padding-left: 1.3em;
+  position: relative;
+}
+
+.service-includes li::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 0.5em;
+  width: 12px; height: 1px;
+  background: var(--c-orange);
+}
+
+/* ---------- CTA lateral fixa ---------- */
+.services-cta-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  background: var(--c-black);
+  color: var(--c-white);
+  padding: var(--space-4) var(--container-pad);
+  border-radius: var(--radius-md);
+  flex-wrap: wrap;
+}
+
+.services-cta-strip h2 { color: var(--c-white); font-size: var(--fs-lg); }
+.services-cta-strip p { color: var(--c-grey-400); margin-top: 0.4em; }

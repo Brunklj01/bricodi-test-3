@@ -1,0 +1,32 @@
+PASTA IMAGENS — Bricodi
+========================
+
+Por respeito pelos direitos de autor, este projeto não inclui
+fotografias de stock nem imagens de terceiros. Em vez disso, as
+zonas de fotografia usam um bloco de marcador visual (".ph-image",
+definido em css/style.css) que mantém a composição do layout até
+serem colocadas fotografias reais da Bricodi.
+
+Para ativar as fotografias definitivas, substitua cada bloco
+".ph-image" pela respetiva tag <img>, guardando os ficheiros
+nesta pasta com os nomes sugeridos abaixo (ou outros à sua
+escolha, ajustando o "src" em cada página):
+
+  hero.jpg                 → imagem de destaque da página inicial
+  servico-mudancas.jpg      → secção "Mudanças" (servicos.html)
+  servico-remodelacoes.jpg  → secção "Remodelações"
+  servico-portas-janelas.jpg→ secção "Portas e Janelas"
+  servico-pavimentos.jpg    → secção "Pavimentos"
+  servico-cozinhas.jpg      → secção "Cozinhas"
+  equipa.jpg                 → página "Sobre Nós"
+  mapa-zonas.jpg              → secção "Zonas de atuação" (opcional,
+                                pode manter-se o mapa do Google em
+                                contacto.html)
+  og-bricodi.jpg              → imagem usada nas partilhas em redes
+                                sociais (Open Graph / Twitter Card),
+                                idealmente 1200x630 px
+
+Recomendação: use fotografias reais de obras já realizadas pela
+Bricodi, em boa resolução (mínimo 1600px de largura para imagens
+de destaque) e comprimidas para a web (formato .jpg ou .webp) de
+forma a manter o site rápido.

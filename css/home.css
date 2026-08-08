@@ -1,0 +1,319 @@
+/* ============================================================
+   BRICODI — home.css
+   Estilos exclusivos da página inicial.
+   ============================================================ */
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  min-height: 92vh;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: stretch;
+  padding-top: 84px;
+  background:
+    radial-gradient(circle, rgba(18,18,18,0.06) 1px, transparent 1px) 0 0 / 28px 28px,
+    var(--c-grey-50);
+  overflow: hidden;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--space-6) var(--container-pad);
+  max-width: 640px;
+}
+
+.hero-content h1 {
+  font-size: clamp(2.4rem, 4.4vw, var(--fs-3xl));
+  margin-block: var(--space-2) var(--space-3);
+}
+
+.hero-content h1 em {
+  font-style: normal;
+  color: var(--c-orange);
+}
+
+.hero-actions {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.hero-meta {
+  display: flex;
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+  padding-top: var(--space-3);
+  border-top: var(--border-hair);
+}
+
+.hero-meta div { display: flex; flex-direction: column; gap: 0.2em; }
+.hero-meta strong {
+  font-family: var(--font-mono);
+  font-size: var(--fs-md);
+  color: var(--c-black);
+}
+.hero-meta span { font-size: var(--fs-2xs); color: var(--c-grey-600); text-transform: uppercase; letter-spacing: 0.08em; }
+
+.hero-media {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.02);
+}
+
+.hero-media .frame-tag {
+  position: absolute;
+  left: var(--space-2);
+  bottom: var(--space-2);
+  background: rgba(18,18,18,0.82);
+  color: var(--c-white);
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.6em 1em;
+  z-index: 2;
+}
+
+/* ---------- Serviços (grid assimétrica) ---------- */
+.services-intro {
+  display: grid;
+  grid-template-columns: 0.9fr 1.4fr;
+  gap: var(--space-4);
+  align-items: end;
+  margin-bottom: var(--space-5);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1px;
+  background: var(--c-grey-200);
+  border: 1px solid var(--c-grey-200);
+}
+
+.service-card {
+  background: var(--c-white);
+  padding: var(--space-4) var(--space-3);
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  min-height: 280px;
+  position: relative;
+  transition: background var(--dur-fast) ease, transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) ease, z-index 0s;
+}
+
+.service-card:hover {
+  background: var(--c-white);
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lift);
+  z-index: 3;
+}
+
+.service-card:nth-child(3n+1) { grid-column: span 3; }
+.service-card:nth-child(3n+2) { grid-column: span 2; }
+.service-card:nth-child(3n+3) { grid-column: span 1; min-height: 200px; }
+
+.service-card .num {
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+  color: var(--c-orange);
+  margin-bottom: auto;
+}
+
+.service-card h3 {
+  font-size: var(--fs-md);
+  margin-top: var(--space-3);
+}
+
+.service-card p {
+  color: var(--c-grey-600);
+  font-size: var(--fs-sm);
+  margin-top: 0.6em;
+}
+
+.service-card a {
+  margin-top: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c-black);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.service-card a::after { content: "→"; transition: transform var(--dur-fast) var(--ease-out); }
+.service-card a:hover::after { transform: translateX(4px); }
+.service-card a:hover { color: var(--c-orange-dark); }
+
+/* ---------- Como trabalhamos ---------- */
+.process {
+  background: var(--c-black);
+  color: var(--c-white);
+}
+
+.process .section-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+  align-items: end;
+}
+
+.process .section-head h2 { color: var(--c-white); }
+.process .section-head p { color: var(--c-grey-400); }
+
+.process-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-3);
+}
+
+.process-step {
+  border-top: 1px solid rgba(255,255,255,0.18);
+  padding-top: var(--space-2);
+}
+
+.process-step .step-index {
+  font-family: var(--font-mono);
+  color: var(--c-orange-light);
+  font-size: var(--fs-sm);
+  display: block;
+  margin-bottom: var(--space-2);
+}
+
+.process-step h3 { color: var(--c-white); font-size: var(--fs-md); margin-bottom: 0.5em; }
+.process-step p { color: var(--c-grey-400); font-size: var(--fs-sm); }
+
+/* ---------- FAQ ---------- */
+.faq {
+  max-width: 880px;
+}
+
+.faq-item {
+  border-bottom: var(--border-hair);
+}
+
+.faq-question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-block: var(--space-3);
+  background: none;
+  border: none;
+  text-align: left;
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--c-black);
+}
+
+.faq-question .icon {
+  flex-shrink: 0;
+  width: 28px; height: 28px;
+  border: var(--border-hair);
+  border-radius: 50%;
+  position: relative;
+}
+.faq-question .icon::before, .faq-question .icon::after {
+  content: "";
+  position: absolute;
+  background: var(--c-black);
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  transition: transform var(--dur-fast) var(--ease-out), opacity var(--dur-fast) ease;
+}
+.faq-question .icon::before { width: 10px; height: 1.5px; }
+.faq-question .icon::after { width: 1.5px; height: 10px; }
+.faq-question[aria-expanded="true"] .icon::after { opacity: 0; transform: translate(-50%,-50%) rotate(90deg); }
+.faq-question[aria-expanded="true"] .icon { border-color: var(--c-orange); }
+.faq-question[aria-expanded="true"] .icon::before { background: var(--c-orange); }
+
+.faq-answer {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height var(--dur-med) var(--ease-out);
+}
+
+.faq-answer p {
+  padding-bottom: var(--space-3);
+  color: var(--c-grey-700);
+  max-width: 68ch;
+}
+
+/* ---------- Áreas de atuação ---------- */
+.areas-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: var(--space-5);
+  align-items: center;
+}
+
+.areas-statement h2 {
+  font-size: clamp(2rem, 4vw, var(--fs-2xl));
+  margin-block: var(--space-2) var(--space-3);
+  max-width: 14ch;
+}
+
+.areas-statement h2 em {
+  font-style: normal;
+  color: var(--c-orange);
+}
+
+.areas-statement .lede { margin-bottom: var(--space-4); }
+
+.areas-regions {
+  border-top: var(--border-hair);
+}
+
+.areas-regions li {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  padding-block: 1.15em;
+  border-bottom: var(--border-hair);
+  transition: padding-left var(--dur-fast) var(--ease-out);
+}
+
+.areas-regions li:hover { padding-left: 0.4em; }
+
+.region-num {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--c-orange);
+  flex-shrink: 0;
+}
+
+.region-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-md);
+  color: var(--c-black);
+}
+
+/* ---------- CTA final ---------- */
+.cta-final {
+  background: var(--c-orange);
+  color: var(--c-white);
+  text-align: center;
+  padding-block: var(--space-6);
+}
+
+.cta-final h2 { color: var(--c-white); font-size: clamp(2rem, 4vw, var(--fs-2xl)); max-width: 18ch; margin-inline: auto; }
+.cta-final p { color: rgba(255,255,255,0.86); margin-top: var(--space-2); }
+.cta-final .hero-actions { justify-content: center; margin-top: var(--space-4); }
+.cta-final .btn-primary:hover { background: var(--c-black); }
+.cta-final .btn-outline-light:hover { background: var(--c-black); border-color: var(--c-black); }
